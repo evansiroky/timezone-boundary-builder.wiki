@@ -10,3 +10,7 @@ This error happens when no geographic data was found with a overpass query.  Thi
 ## `Invalid geojson received in Overpass Result`
 
 This error occurs when geojson is received from Overpass, but the geojson received is invalid geojson.  The particular geojson causing the issue will be saved to a file and you must manually inspect it.  The library [geojsonhint](https://github.com/mapbox/geojsonhint) will give you a hint as to what line in the saved file you should look at to investigate.  This error is most frequently caused by people deleting data about boundaries from relations and the boundaries must be fixed in OpenStreetMap.
+
+## `Validation error: ... intersects ... area: ###`
+
+These validation errors occur when two timezone boundaries intersect by more than a trivial amount.  This project produces timezones that do not overlap each other, so the overlapping areas must be examined and modified so they don't overlap.
