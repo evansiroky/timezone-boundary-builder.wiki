@@ -1,6 +1,6 @@
 Welcome to the timezone-boundary-builder troubleshooting wiki!  This page will contain common problems encountered with the script and recommendations on how to overcome them.
 
-## `Error: No data found for this query:`
+## `No data for the following query:`
 
 This error happens when no geographic data was found with a overpass query.  This can happen because of 2 reasons:
 
