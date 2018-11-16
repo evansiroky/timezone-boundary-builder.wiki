@@ -13,4 +13,4 @@ This error occurs when geojson is received from Overpass, but the geojson receiv
 
 ## `Validation error: ... intersects ... area: ###`
 
-These validation errors occur when two timezone boundaries intersect by more than a trivial amount.  This project produces timezones that do not overlap each other, so the overlapping areas must be examined and modified so they don't overlap.
+These validation errors occur when two timezone boundaries intersect by more than a trivial amount.  This project produces timezones are allowed to overlap each other, but only in certain areas as defined in the `expectedZoneOverlaps.json` file.  A file with the overlapping areas will be outputted.  If the area should be allowed to overlap, then an entry for the zone overlaps should be defined in the `expectedZoneOverlaps.json` file.  This check is needed because there will frequently be times when the data fetched for an Overpass Turbo API query will contain a larger area than expected causing overlaps that don't make sense.
